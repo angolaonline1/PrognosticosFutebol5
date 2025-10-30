@@ -1,0 +1,1442 @@
+{
+  "timestamp": 1761823201.0277703,
+  "predictions": [
+    {
+      "id": 1001,
+      "sport": "football",
+      "league": "Premier League",
+      "country": "England",
+      "homeTeam": "Manchester City",
+      "awayTeam": "Liverpool",
+      "date": "2025-10-30",
+      "time": "16:00",
+      "venue": "Etihad Stadium",
+      "prediction": "Vitória Casa",
+      "predictionCode": "1X2 - Casa (1)",
+      "odds": {
+        "home": 1.93,
+        "away": 3.11,
+        "draw": 4.09
+      },
+      "mainOdd": 1.95,
+      "probability": 60,
+      "confidence": "low",
+      "analysis": [
+        "Manchester City apresenta forte desempenho recente",
+        "Liverpool com momento inconstante fora de casa",
+        "Estatísticas e forma recente favorecem este prognóstico",
+        "Análise de IA indica 60% de probabilidade"
+      ],
+      "stats": {
+        "homeForm": "V-V-E-V-D",
+        "awayForm": "E-D-V-E-D",
+        "h2h": "Equilíbrio nos últimos confrontos",
+        "goals": "Média de 2.5 pontos/gols"
+      },
+      "highlight": false
+    },
+    {
+      "id": 1002,
+      "sport": "football",
+      "league": "La Liga",
+      "country": "Spain",
+      "homeTeam": "Real Madrid",
+      "awayTeam": "Barcelona",
+      "date": "2025-10-30",
+      "time": "20:00",
+      "venue": "Santiago Bernabéu",
+      "prediction": "Vitória Casa",
+      "predictionCode": "1X2 - Casa (1)",
+      "odds": {
+        "home": 2.74,
+        "away": 3.26,
+        "draw": 4.09
+      },
+      "mainOdd": 1.95,
+      "probability": 60,
+      "confidence": "low",
+      "analysis": [
+        "Real Madrid apresenta forte desempenho recente",
+        "Barcelona com momento inconstante fora de casa",
+        "Estatísticas e forma recente favorecem este prognóstico",
+        "Análise de IA indica 60% de probabilidade"
+      ],
+      "stats": {
+        "homeForm": "V-V-E-V-D",
+        "awayForm": "E-D-V-E-D",
+        "h2h": "Equilíbrio nos últimos confrontos",
+        "goals": "Média de 2.3 pontos/gols"
+      },
+      "highlight": false
+    },
+    {
+      "id": 1003,
+      "sport": "football",
+      "league": "Serie A",
+      "country": "Italy",
+      "homeTeam": "Inter de Milão",
+      "awayTeam": "Napoli",
+      "date": "2025-10-30",
+      "time": "18:45",
+      "venue": "San Siro",
+      "prediction": "Menos de 3.5 Gols",
+      "predictionCode": "Under 3.5",
+      "odds": {
+        "home": 3.4,
+        "away": 2.78,
+        "draw": 4.09
+      },
+      "mainOdd": 1.45,
+      "probability": 64,
+      "confidence": "low",
+      "analysis": [
+        "Inter de Milão apresenta forte desempenho recente",
+        "Napoli com momento inconstante fora de casa",
+        "Estatísticas e forma recente favorecem este prognóstico",
+        "Análise de IA indica 64% de probabilidade"
+      ],
+      "stats": {
+        "homeForm": "V-V-E-V-D",
+        "awayForm": "E-D-V-E-D",
+        "h2h": "Equilíbrio nos últimos confrontos",
+        "goals": "Média de 2.8 pontos/gols"
+      },
+      "highlight": false
+    },
+    {
+      "id": 1004,
+      "sport": "football",
+      "league": "Bundesliga",
+      "country": "Germany",
+      "homeTeam": "Bayern de Munique",
+      "awayTeam": "Borussia Dortmund",
+      "date": "2025-10-30",
+      "time": "17:30",
+      "venue": "Allianz Arena",
+      "prediction": "Casa e Mais de 2.5",
+      "predictionCode": "Casa + Over 2.5",
+      "odds": {
+        "home": 3.58,
+        "away": 3.36,
+        "draw": 4.09
+      },
+      "mainOdd": 2.05,
+      "probability": 60,
+      "confidence": "low",
+      "analysis": [
+        "Bayern de Munique apresenta forte desempenho recente",
+        "Borussia Dortmund com momento inconstante fora de casa",
+        "Estatísticas e forma recente favorecem este prognóstico",
+        "Análise de IA indica 60% de probabilidade"
+      ],
+      "stats": {
+        "homeForm": "V-V-E-V-D",
+        "awayForm": "E-D-V-E-D",
+        "h2h": "Equilíbrio nos últimos confrontos",
+        "goals": "Média de 3.0 pontos/gols"
+      },
+      "highlight": false
+    },
+    {
+      "id": 1005,
+      "sport": "football",
+      "league": "Ligue 1",
+      "country": "France",
+      "homeTeam": "Paris Saint-Germain",
+      "awayTeam": "Olympique de Marselha",
+      "date": "2025-10-31",
+      "time": "20:00",
+      "venue": "Parc des Princes",
+      "prediction": "Mais de 2.5 Gols",
+      "predictionCode": "Over 2.5",
+      "odds": {
+        "home": 3.42,
+        "away": 2.71,
+        "draw": 3.56
+      },
+      "mainOdd": 1.68,
+      "probability": 60,
+      "confidence": "low",
+      "analysis": [
+        "Paris Saint-Germain apresenta forte desempenho recente",
+        "Olympique de Marselha com momento inconstante fora de casa",
+        "Estatísticas e forma recente favorecem este prognóstico",
+        "Análise de IA indica 60% de probabilidade"
+      ],
+      "stats": {
+        "homeForm": "V-V-E-V-D",
+        "awayForm": "E-D-V-E-D",
+        "h2h": "Equilíbrio nos últimos confrontos",
+        "goals": "Média de 2.4 pontos/gols"
+      },
+      "highlight": false
+    },
+    {
+      "id": 1006,
+      "sport": "football",
+      "league": "Champions League",
+      "country": "Europe",
+      "homeTeam": "Arsenal",
+      "awayTeam": "Bayern de Munique",
+      "date": "2025-10-31",
+      "time": "20:00",
+      "venue": "Emirates Stadium",
+      "prediction": "Casa e Mais de 2.5",
+      "predictionCode": "Casa + Over 2.5",
+      "odds": {
+        "home": 3.22,
+        "away": 4.78,
+        "draw": 3.56
+      },
+      "mainOdd": 2.05,
+      "probability": 60,
+      "confidence": "low",
+      "analysis": [
+        "Arsenal apresenta forte desempenho recente",
+        "Bayern de Munique com momento inconstante fora de casa",
+        "Estatísticas e forma recente favorecem este prognóstico",
+        "Análise de IA indica 60% de probabilidade"
+      ],
+      "stats": {
+        "homeForm": "V-V-E-V-D",
+        "awayForm": "E-D-V-E-D",
+        "h2h": "Equilíbrio nos últimos confrontos",
+        "goals": "Média de 3.0 pontos/gols"
+      },
+      "highlight": false
+    },
+    {
+      "id": 1007,
+      "sport": "football",
+      "league": "Premier League",
+      "country": "England",
+      "homeTeam": "Chelsea",
+      "awayTeam": "Tottenham",
+      "date": "2025-10-31",
+      "time": "14:00",
+      "venue": "Stamford Bridge",
+      "prediction": "Menos de 3.5 Gols",
+      "predictionCode": "Under 3.5",
+      "odds": {
+        "home": 1.85,
+        "away": 4.58,
+        "draw": 3.56
+      },
+      "mainOdd": 1.45,
+      "probability": 64,
+      "confidence": "low",
+      "analysis": [
+        "Chelsea apresenta forte desempenho recente",
+        "Tottenham com momento inconstante fora de casa",
+        "Estatísticas e forma recente favorecem este prognóstico",
+        "Análise de IA indica 64% de probabilidade"
+      ],
+      "stats": {
+        "homeForm": "V-V-E-V-D",
+        "awayForm": "E-D-V-E-D",
+        "h2h": "Equilíbrio nos últimos confrontos",
+        "goals": "Média de 2.8 pontos/gols"
+      },
+      "highlight": false
+    },
+    {
+      "id": 1008,
+      "sport": "football",
+      "league": "La Liga",
+      "country": "Spain",
+      "homeTeam": "Atlético de Madrid",
+      "awayTeam": "Sevilla",
+      "date": "2025-11-01",
+      "time": "19:00",
+      "venue": "Wanda Metropolitano",
+      "prediction": "Ambas as Equipas Marcam",
+      "predictionCode": "BTTS - Sim",
+      "odds": {
+        "home": 2.99,
+        "away": 4.06,
+        "draw": 3.55
+      },
+      "mainOdd": 1.72,
+      "probability": 60,
+      "confidence": "low",
+      "analysis": [
+        "Atlético de Madrid apresenta forte desempenho recente",
+        "Sevilla com momento inconstante fora de casa",
+        "Estatísticas e forma recente favorecem este prognóstico",
+        "Análise de IA indica 60% de probabilidade"
+      ],
+      "stats": {
+        "homeForm": "V-V-E-V-D",
+        "awayForm": "E-D-V-E-D",
+        "h2h": "Equilíbrio nos últimos confrontos",
+        "goals": "Média de 3.1 pontos/gols"
+      },
+      "highlight": true
+    },
+    {
+      "id": 1009,
+      "sport": "football",
+      "league": "Primeira Liga",
+      "country": "Portugal",
+      "homeTeam": "Benfica",
+      "awayTeam": "Porto",
+      "date": "2025-10-30",
+      "time": "20:30",
+      "venue": "Estádio da Luz",
+      "prediction": "Casa e Mais de 2.5",
+      "predictionCode": "Casa + Over 2.5",
+      "odds": {
+        "home": 2.34,
+        "away": 2.81,
+        "draw": 4.09
+      },
+      "mainOdd": 2.05,
+      "probability": 60,
+      "confidence": "low",
+      "analysis": [
+        "Benfica apresenta forte desempenho recente",
+        "Porto com momento inconstante fora de casa",
+        "Estatísticas e forma recente favorecem este prognóstico",
+        "Análise de IA indica 60% de probabilidade"
+      ],
+      "stats": {
+        "homeForm": "V-V-E-V-D",
+        "awayForm": "E-D-V-E-D",
+        "h2h": "Equilíbrio nos últimos confrontos",
+        "goals": "Média de 2.8 pontos/gols"
+      },
+      "highlight": false
+    },
+    {
+      "id": 1010,
+      "sport": "football",
+      "league": "Eredivisie",
+      "country": "Netherlands",
+      "homeTeam": "Ajax",
+      "awayTeam": "PSV",
+      "date": "2025-10-30",
+      "time": "16:45",
+      "venue": "Johan Cruijff Arena",
+      "prediction": "Mais de 2.5 Gols",
+      "predictionCode": "Over 2.5",
+      "odds": {
+        "home": 2.28,
+        "away": 3.15,
+        "draw": 4.09
+      },
+      "mainOdd": 1.68,
+      "probability": 60,
+      "confidence": "low",
+      "analysis": [
+        "Ajax apresenta forte desempenho recente",
+        "PSV com momento inconstante fora de casa",
+        "Estatísticas e forma recente favorecem este prognóstico",
+        "Análise de IA indica 60% de probabilidade"
+      ],
+      "stats": {
+        "homeForm": "V-V-E-V-D",
+        "awayForm": "E-D-V-E-D",
+        "h2h": "Equilíbrio nos últimos confrontos",
+        "goals": "Média de 2.8 pontos/gols"
+      },
+      "highlight": false
+    },
+    {
+      "id": 1011,
+      "sport": "football",
+      "league": "Girabola",
+      "country": "Angola",
+      "homeTeam": "Petro de Luanda",
+      "awayTeam": "1º de Agosto",
+      "date": "2025-10-30",
+      "time": "15:30",
+      "venue": "Estádio 11 de Novembro",
+      "prediction": "Ambas as Equipas Marcam",
+      "predictionCode": "BTTS - Sim",
+      "odds": {
+        "home": 2.16,
+        "away": 4.92,
+        "draw": 4.09
+      },
+      "mainOdd": 1.72,
+      "probability": 60,
+      "confidence": "low",
+      "analysis": [
+        "Petro de Luanda apresenta forte desempenho recente",
+        "1º de Agosto com momento inconstante fora de casa",
+        "Estatísticas e forma recente favorecem este prognóstico",
+        "Análise de IA indica 60% de probabilidade"
+      ],
+      "stats": {
+        "homeForm": "V-V-E-V-D",
+        "awayForm": "E-D-V-E-D",
+        "h2h": "Equilíbrio nos últimos confrontos",
+        "goals": "Média de 2.5 pontos/gols"
+      },
+      "highlight": false
+    },
+    {
+      "id": 1012,
+      "sport": "football",
+      "league": "MLS",
+      "country": "USA",
+      "homeTeam": "LA Galaxy",
+      "awayTeam": "Seattle Sounders",
+      "date": "2025-10-31",
+      "time": "22:00",
+      "venue": "Dignity Health Sports Park",
+      "prediction": "Casa e Mais de 2.5",
+      "predictionCode": "Casa + Over 2.5",
+      "odds": {
+        "home": 3.0,
+        "away": 3.69,
+        "draw": 3.56
+      },
+      "mainOdd": 2.05,
+      "probability": 60,
+      "confidence": "low",
+      "analysis": [
+        "LA Galaxy apresenta forte desempenho recente",
+        "Seattle Sounders com momento inconstante fora de casa",
+        "Estatísticas e forma recente favorecem este prognóstico",
+        "Análise de IA indica 60% de probabilidade"
+      ],
+      "stats": {
+        "homeForm": "V-V-E-V-D",
+        "awayForm": "E-D-V-E-D",
+        "h2h": "Equilíbrio nos últimos confrontos",
+        "goals": "Média de 2.8 pontos/gols"
+      },
+      "highlight": false
+    },
+    {
+      "id": 2000,
+      "sport": "basketball",
+      "league": "NBA",
+      "country": "USA",
+      "homeTeam": "Los Angeles Lakers",
+      "awayTeam": "Boston Celtics",
+      "date": "2025-10-30",
+      "time": "19:00",
+      "venue": "Arena",
+      "prediction": "Handicap -5.5 Casa",
+      "predictionCode": "Spread -5.5",
+      "odds": {
+        "home": 2.9,
+        "away": 4.48
+      },
+      "mainOdd": 1.85,
+      "probability": 60,
+      "confidence": "low",
+      "analysis": [
+        "Los Angeles Lakers apresenta forte desempenho recente",
+        "Boston Celtics com momento inconstante fora de casa",
+        "Estatísticas e forma recente favorecem este prognóstico",
+        "Análise de IA indica 60% de probabilidade"
+      ],
+      "stats": {
+        "homeForm": "V-V-E-V-D",
+        "awayForm": "E-D-V-E-D",
+        "h2h": "Equilíbrio nos últimos confrontos",
+        "goals": "Média de 2.9 pontos/gols"
+      },
+      "highlight": false
+    },
+    {
+      "id": 2001,
+      "sport": "basketball",
+      "league": "NBA",
+      "country": "USA",
+      "homeTeam": "Golden State Warriors",
+      "awayTeam": "Miami Heat",
+      "date": "2025-10-31",
+      "time": "20:00",
+      "venue": "Arena",
+      "prediction": "Handicap -5.5 Casa",
+      "predictionCode": "Spread -5.5",
+      "odds": {
+        "home": 3.59,
+        "away": 2.63
+      },
+      "mainOdd": 1.85,
+      "probability": 60,
+      "confidence": "low",
+      "analysis": [
+        "Golden State Warriors apresenta forte desempenho recente",
+        "Miami Heat com momento inconstante fora de casa",
+        "Estatísticas e forma recente favorecem este prognóstico",
+        "Análise de IA indica 60% de probabilidade"
+      ],
+      "stats": {
+        "homeForm": "V-V-E-V-D",
+        "awayForm": "E-D-V-E-D",
+        "h2h": "Equilíbrio nos últimos confrontos",
+        "goals": "Média de 2.8 pontos/gols"
+      },
+      "highlight": false
+    },
+    {
+      "id": 2002,
+      "sport": "basketball",
+      "league": "NBA",
+      "country": "USA",
+      "homeTeam": "Denver Nuggets",
+      "awayTeam": "Phoenix Suns",
+      "date": "2025-11-01",
+      "time": "21:00",
+      "venue": "Arena",
+      "prediction": "Handicap -5.5 Casa",
+      "predictionCode": "Spread -5.5",
+      "odds": {
+        "home": 2.41,
+        "away": 3.52
+      },
+      "mainOdd": 1.85,
+      "probability": 60,
+      "confidence": "low",
+      "analysis": [
+        "Denver Nuggets apresenta forte desempenho recente",
+        "Phoenix Suns com momento inconstante fora de casa",
+        "Estatísticas e forma recente favorecem este prognóstico",
+        "Análise de IA indica 60% de probabilidade"
+      ],
+      "stats": {
+        "homeForm": "V-V-E-V-D",
+        "awayForm": "E-D-V-E-D",
+        "h2h": "Equilíbrio nos últimos confrontos",
+        "goals": "Média de 2.4 pontos/gols"
+      },
+      "highlight": false
+    },
+    {
+      "id": 2003,
+      "sport": "basketball",
+      "league": "Liga ACB",
+      "country": "Spain",
+      "homeTeam": "Real Madrid",
+      "awayTeam": "Barcelona",
+      "date": "2025-11-02",
+      "time": "19:00",
+      "venue": "Arena",
+      "prediction": "Mais de 200 Pontos",
+      "predictionCode": "Over 200",
+      "odds": {
+        "home": 2.74,
+        "away": 3.26
+      },
+      "mainOdd": 1.75,
+      "probability": 60,
+      "confidence": "low",
+      "analysis": [
+        "Real Madrid apresenta forte desempenho recente",
+        "Barcelona com momento inconstante fora de casa",
+        "Estatísticas e forma recente favorecem este prognóstico",
+        "Análise de IA indica 60% de probabilidade"
+      ],
+      "stats": {
+        "homeForm": "V-V-E-V-D",
+        "awayForm": "E-D-V-E-D",
+        "h2h": "Equilíbrio nos últimos confrontos",
+        "goals": "Média de 2.6 pontos/gols"
+      },
+      "highlight": false
+    },
+    {
+      "id": 2004,
+      "sport": "basketball",
+      "league": "EuroLeague",
+      "country": "Europe",
+      "homeTeam": "Olympiacos",
+      "awayTeam": "Panathinaikos",
+      "date": "2025-10-30",
+      "time": "20:00",
+      "venue": "Arena",
+      "prediction": "Vitória Casa",
+      "predictionCode": "Moneyline Casa",
+      "odds": {
+        "home": 2.98,
+        "away": 3.44
+      },
+      "mainOdd": 1.9,
+      "probability": 60,
+      "confidence": "low",
+      "analysis": [
+        "Olympiacos apresenta forte desempenho recente",
+        "Panathinaikos com momento inconstante fora de casa",
+        "Estatísticas e forma recente favorecem este prognóstico",
+        "Análise de IA indica 60% de probabilidade"
+      ],
+      "stats": {
+        "homeForm": "V-V-E-V-D",
+        "awayForm": "E-D-V-E-D",
+        "h2h": "Equilíbrio nos últimos confrontos",
+        "goals": "Média de 2.9 pontos/gols"
+      },
+      "highlight": true
+    },
+    {
+      "id": 2005,
+      "sport": "basketball",
+      "league": "BBL",
+      "country": "Germany",
+      "homeTeam": "Bayern Munich",
+      "awayTeam": "Alba Berlin",
+      "date": "2025-10-31",
+      "time": "21:00",
+      "venue": "Arena",
+      "prediction": "Handicap -5.5 Casa",
+      "predictionCode": "Spread -5.5",
+      "odds": {
+        "home": 3.74,
+        "away": 3.47
+      },
+      "mainOdd": 1.85,
+      "probability": 60,
+      "confidence": "low",
+      "analysis": [
+        "Bayern Munich apresenta forte desempenho recente",
+        "Alba Berlin com momento inconstante fora de casa",
+        "Estatísticas e forma recente favorecem este prognóstico",
+        "Análise de IA indica 60% de probabilidade"
+      ],
+      "stats": {
+        "homeForm": "V-V-E-V-D",
+        "awayForm": "E-D-V-E-D",
+        "h2h": "Equilíbrio nos últimos confrontos",
+        "goals": "Média de 2.9 pontos/gols"
+      },
+      "highlight": false
+    },
+    {
+      "id": 2006,
+      "sport": "basketball",
+      "league": "LNB Pro A",
+      "country": "France",
+      "homeTeam": "ASVEL",
+      "awayTeam": "Monaco",
+      "date": "2025-11-01",
+      "time": "19:00",
+      "venue": "Arena",
+      "prediction": "Vitória Casa",
+      "predictionCode": "Moneyline Casa",
+      "odds": {
+        "home": 3.16,
+        "away": 2.97
+      },
+      "mainOdd": 1.9,
+      "probability": 60,
+      "confidence": "low",
+      "analysis": [
+        "ASVEL apresenta forte desempenho recente",
+        "Monaco com momento inconstante fora de casa",
+        "Estatísticas e forma recente favorecem este prognóstico",
+        "Análise de IA indica 60% de probabilidade"
+      ],
+      "stats": {
+        "homeForm": "V-V-E-V-D",
+        "awayForm": "E-D-V-E-D",
+        "h2h": "Equilíbrio nos últimos confrontos",
+        "goals": "Média de 2.5 pontos/gols"
+      },
+      "highlight": false
+    },
+    {
+      "id": 2007,
+      "sport": "basketball",
+      "league": "BSL",
+      "country": "Turkey",
+      "homeTeam": "Fenerbahce",
+      "awayTeam": "Anadolu Efes",
+      "date": "2025-11-02",
+      "time": "20:00",
+      "venue": "Arena",
+      "prediction": "Handicap -5.5 Casa",
+      "predictionCode": "Spread -5.5",
+      "odds": {
+        "home": 2.87,
+        "away": 3.57
+      },
+      "mainOdd": 1.85,
+      "probability": 60,
+      "confidence": "low",
+      "analysis": [
+        "Fenerbahce apresenta forte desempenho recente",
+        "Anadolu Efes com momento inconstante fora de casa",
+        "Estatísticas e forma recente favorecem este prognóstico",
+        "Análise de IA indica 60% de probabilidade"
+      ],
+      "stats": {
+        "homeForm": "V-V-E-V-D",
+        "awayForm": "E-D-V-E-D",
+        "h2h": "Equilíbrio nos últimos confrontos",
+        "goals": "Média de 3.1 pontos/gols"
+      },
+      "highlight": false
+    },
+    {
+      "id": 2008,
+      "sport": "basketball",
+      "league": "Lega Basket Serie A",
+      "country": "Italy",
+      "homeTeam": "Virtus Bologna",
+      "awayTeam": "Olimpia Milano",
+      "date": "2025-10-30",
+      "time": "21:00",
+      "venue": "Arena",
+      "prediction": "Mais de 200 Pontos",
+      "predictionCode": "Over 200",
+      "odds": {
+        "home": 2.04,
+        "away": 3.5
+      },
+      "mainOdd": 1.75,
+      "probability": 60,
+      "confidence": "low",
+      "analysis": [
+        "Virtus Bologna apresenta forte desempenho recente",
+        "Olimpia Milano com momento inconstante fora de casa",
+        "Estatísticas e forma recente favorecem este prognóstico",
+        "Análise de IA indica 60% de probabilidade"
+      ],
+      "stats": {
+        "homeForm": "V-V-E-V-D",
+        "awayForm": "E-D-V-E-D",
+        "h2h": "Equilíbrio nos últimos confrontos",
+        "goals": "Média de 3.0 pontos/gols"
+      },
+      "highlight": false
+    },
+    {
+      "id": 2009,
+      "sport": "basketball",
+      "league": "VTB United League",
+      "country": "Russia",
+      "homeTeam": "CSKA Moscow",
+      "awayTeam": "Zenit St Petersburg",
+      "date": "2025-10-31",
+      "time": "19:00",
+      "venue": "Arena",
+      "prediction": "Vitória Casa",
+      "predictionCode": "Moneyline Casa",
+      "odds": {
+        "home": 3.34,
+        "away": 3.5
+      },
+      "mainOdd": 1.9,
+      "probability": 60,
+      "confidence": "low",
+      "analysis": [
+        "CSKA Moscow apresenta forte desempenho recente",
+        "Zenit St Petersburg com momento inconstante fora de casa",
+        "Estatísticas e forma recente favorecem este prognóstico",
+        "Análise de IA indica 60% de probabilidade"
+      ],
+      "stats": {
+        "homeForm": "V-V-E-V-D",
+        "awayForm": "E-D-V-E-D",
+        "h2h": "Equilíbrio nos últimos confrontos",
+        "goals": "Média de 3.1 pontos/gols"
+      },
+      "highlight": false
+    },
+    {
+      "id": 2010,
+      "sport": "basketball",
+      "league": "CBA",
+      "country": "China",
+      "homeTeam": "Beijing Ducks",
+      "awayTeam": "Guangdong Tigers",
+      "date": "2025-11-01",
+      "time": "20:00",
+      "venue": "Arena",
+      "prediction": "Handicap -5.5 Casa",
+      "predictionCode": "Spread -5.5",
+      "odds": {
+        "home": 2.79,
+        "away": 3.12
+      },
+      "mainOdd": 1.85,
+      "probability": 60,
+      "confidence": "low",
+      "analysis": [
+        "Beijing Ducks apresenta forte desempenho recente",
+        "Guangdong Tigers com momento inconstante fora de casa",
+        "Estatísticas e forma recente favorecem este prognóstico",
+        "Análise de IA indica 60% de probabilidade"
+      ],
+      "stats": {
+        "homeForm": "V-V-E-V-D",
+        "awayForm": "E-D-V-E-D",
+        "h2h": "Equilíbrio nos últimos confrontos",
+        "goals": "Média de 2.7 pontos/gols"
+      },
+      "highlight": false
+    },
+    {
+      "id": 2011,
+      "sport": "basketball",
+      "league": "NBL",
+      "country": "Australia",
+      "homeTeam": "Sydney Kings",
+      "awayTeam": "Melbourne United",
+      "date": "2025-11-02",
+      "time": "21:00",
+      "venue": "Arena",
+      "prediction": "Mais de 200 Pontos",
+      "predictionCode": "Over 200",
+      "odds": {
+        "home": 2.82,
+        "away": 4.94
+      },
+      "mainOdd": 1.75,
+      "probability": 60,
+      "confidence": "low",
+      "analysis": [
+        "Sydney Kings apresenta forte desempenho recente",
+        "Melbourne United com momento inconstante fora de casa",
+        "Estatísticas e forma recente favorecem este prognóstico",
+        "Análise de IA indica 60% de probabilidade"
+      ],
+      "stats": {
+        "homeForm": "V-V-E-V-D",
+        "awayForm": "E-D-V-E-D",
+        "h2h": "Equilíbrio nos últimos confrontos",
+        "goals": "Média de 2.9 pontos/gols"
+      },
+      "highlight": false
+    },
+    {
+      "id": 3000,
+      "sport": "volleyball",
+      "league": "Serie A1",
+      "country": "Italy",
+      "homeTeam": "Trentino",
+      "awayTeam": "Perugia",
+      "date": "2025-10-30",
+      "time": "18:30",
+      "venue": "Arena",
+      "prediction": "Vitória Casa 3-0 ou 3-1",
+      "predictionCode": "Set Exacto",
+      "odds": {
+        "home": 3.73,
+        "away": 3.97
+      },
+      "mainOdd": 2.1,
+      "probability": 60,
+      "confidence": "low",
+      "analysis": [
+        "Trentino apresenta forte desempenho recente",
+        "Perugia com momento inconstante fora de casa",
+        "Estatísticas e forma recente favorecem este prognóstico",
+        "Análise de IA indica 60% de probabilidade"
+      ],
+      "stats": {
+        "homeForm": "V-V-E-V-D",
+        "awayForm": "E-D-V-E-D",
+        "h2h": "Equilíbrio nos últimos confrontos",
+        "goals": "Média de 2.3 pontos/gols"
+      },
+      "highlight": false
+    },
+    {
+      "id": 3001,
+      "sport": "volleyball",
+      "league": "PlusLiga",
+      "country": "Poland",
+      "homeTeam": "Zaksa",
+      "awayTeam": "Jastrzebski",
+      "date": "2025-10-31",
+      "time": "19:30",
+      "venue": "Arena",
+      "prediction": "Vitória Casa 3-0 ou 3-1",
+      "predictionCode": "Set Exacto",
+      "odds": {
+        "home": 3.57,
+        "away": 2.84
+      },
+      "mainOdd": 2.1,
+      "probability": 60,
+      "confidence": "low",
+      "analysis": [
+        "Zaksa apresenta forte desempenho recente",
+        "Jastrzebski com momento inconstante fora de casa",
+        "Estatísticas e forma recente favorecem este prognóstico",
+        "Análise de IA indica 60% de probabilidade"
+      ],
+      "stats": {
+        "homeForm": "V-V-E-V-D",
+        "awayForm": "E-D-V-E-D",
+        "h2h": "Equilíbrio nos últimos confrontos",
+        "goals": "Média de 3.1 pontos/gols"
+      },
+      "highlight": false
+    },
+    {
+      "id": 3002,
+      "sport": "volleyball",
+      "league": "Superliga",
+      "country": "Russia",
+      "homeTeam": "Zenit Kazan",
+      "awayTeam": "Dinamo Moscow",
+      "date": "2025-11-01",
+      "time": "18:30",
+      "venue": "Arena",
+      "prediction": "Vitória Casa",
+      "predictionCode": "Moneyline",
+      "odds": {
+        "home": 2.17,
+        "away": 2.88
+      },
+      "mainOdd": 1.65,
+      "probability": 60,
+      "confidence": "low",
+      "analysis": [
+        "Zenit Kazan apresenta forte desempenho recente",
+        "Dinamo Moscow com momento inconstante fora de casa",
+        "Estatísticas e forma recente favorecem este prognóstico",
+        "Análise de IA indica 60% de probabilidade"
+      ],
+      "stats": {
+        "homeForm": "V-V-E-V-D",
+        "awayForm": "E-D-V-E-D",
+        "h2h": "Equilíbrio nos últimos confrontos",
+        "goals": "Média de 2.6 pontos/gols"
+      },
+      "highlight": false
+    },
+    {
+      "id": 3003,
+      "sport": "volleyball",
+      "league": "Voleybol Ligi",
+      "country": "Turkey",
+      "homeTeam": "Fenerbahce",
+      "awayTeam": "Vakifbank",
+      "date": "2025-10-30",
+      "time": "19:30",
+      "venue": "Arena",
+      "prediction": "Mais de 4.5 Sets",
+      "predictionCode": "Over 4.5 Sets",
+      "odds": {
+        "home": 2.87,
+        "away": 4.75
+      },
+      "mainOdd": 1.8,
+      "probability": 60,
+      "confidence": "low",
+      "analysis": [
+        "Fenerbahce apresenta forte desempenho recente",
+        "Vakifbank com momento inconstante fora de casa",
+        "Estatísticas e forma recente favorecem este prognóstico",
+        "Análise de IA indica 60% de probabilidade"
+      ],
+      "stats": {
+        "homeForm": "V-V-E-V-D",
+        "awayForm": "E-D-V-E-D",
+        "h2h": "Equilíbrio nos últimos confrontos",
+        "goals": "Média de 2.9 pontos/gols"
+      },
+      "highlight": false
+    },
+    {
+      "id": 3004,
+      "sport": "volleyball",
+      "league": "Superliga",
+      "country": "Brazil",
+      "homeTeam": "Sada Cruzeiro",
+      "awayTeam": "Minas",
+      "date": "2025-10-31",
+      "time": "18:30",
+      "venue": "Arena",
+      "prediction": "Vitória Casa",
+      "predictionCode": "Moneyline",
+      "odds": {
+        "home": 3.12,
+        "away": 4.24
+      },
+      "mainOdd": 1.65,
+      "probability": 60,
+      "confidence": "low",
+      "analysis": [
+        "Sada Cruzeiro apresenta forte desempenho recente",
+        "Minas com momento inconstante fora de casa",
+        "Estatísticas e forma recente favorecem este prognóstico",
+        "Análise de IA indica 60% de probabilidade"
+      ],
+      "stats": {
+        "homeForm": "V-V-E-V-D",
+        "awayForm": "E-D-V-E-D",
+        "h2h": "Equilíbrio nos últimos confrontos",
+        "goals": "Média de 2.7 pontos/gols"
+      },
+      "highlight": false
+    },
+    {
+      "id": 3005,
+      "sport": "volleyball",
+      "league": "Bundesliga",
+      "country": "Germany",
+      "homeTeam": "Berlin Recycling",
+      "awayTeam": "VfB Friedrichshafen",
+      "date": "2025-11-01",
+      "time": "19:30",
+      "venue": "Arena",
+      "prediction": "Vitória Casa 3-0 ou 3-1",
+      "predictionCode": "Set Exacto",
+      "odds": {
+        "home": 3.37,
+        "away": 3.39
+      },
+      "mainOdd": 2.1,
+      "probability": 60,
+      "confidence": "low",
+      "analysis": [
+        "Berlin Recycling apresenta forte desempenho recente",
+        "VfB Friedrichshafen com momento inconstante fora de casa",
+        "Estatísticas e forma recente favorecem este prognóstico",
+        "Análise de IA indica 60% de probabilidade"
+      ],
+      "stats": {
+        "homeForm": "V-V-E-V-D",
+        "awayForm": "E-D-V-E-D",
+        "h2h": "Equilíbrio nos últimos confrontos",
+        "goals": "Média de 3.1 pontos/gols"
+      },
+      "highlight": false
+    },
+    {
+      "id": 6000,
+      "sport": "rugby",
+      "league": "Premiership Rugby",
+      "country": "England",
+      "homeTeam": "Saracens",
+      "awayTeam": "Leicester Tigers",
+      "date": "2025-10-30",
+      "time": "15:00",
+      "venue": "Stadium",
+      "prediction": "Mais de 45.5 Pontos",
+      "predictionCode": "Over 45.5",
+      "odds": {
+        "home": 3.29,
+        "away": 4.93,
+        "draw": 4.09
+      },
+      "mainOdd": 1.78,
+      "probability": 60,
+      "confidence": "low",
+      "analysis": [
+        "Saracens apresenta forte desempenho recente",
+        "Leicester Tigers com momento inconstante fora de casa",
+        "Estatísticas e forma recente favorecem este prognóstico",
+        "Análise de IA indica 60% de probabilidade"
+      ],
+      "stats": {
+        "homeForm": "V-V-E-V-D",
+        "awayForm": "E-D-V-E-D",
+        "h2h": "Equilíbrio nos últimos confrontos",
+        "goals": "Média de 2.5 pontos/gols"
+      },
+      "highlight": false
+    },
+    {
+      "id": 6001,
+      "sport": "rugby",
+      "league": "Top 14",
+      "country": "France",
+      "homeTeam": "Toulouse",
+      "awayTeam": "Racing 92",
+      "date": "2025-10-31",
+      "time": "16:00",
+      "venue": "Stadium",
+      "prediction": "Handicap -7.5 Casa",
+      "predictionCode": "Spread -7.5",
+      "odds": {
+        "home": 3.25,
+        "away": 3.36,
+        "draw": 3.56
+      },
+      "mainOdd": 1.9,
+      "probability": 60,
+      "confidence": "low",
+      "analysis": [
+        "Toulouse apresenta forte desempenho recente",
+        "Racing 92 com momento inconstante fora de casa",
+        "Estatísticas e forma recente favorecem este prognóstico",
+        "Análise de IA indica 60% de probabilidade"
+      ],
+      "stats": {
+        "homeForm": "V-V-E-V-D",
+        "awayForm": "E-D-V-E-D",
+        "h2h": "Equilíbrio nos últimos confrontos",
+        "goals": "Média de 2.5 pontos/gols"
+      },
+      "highlight": false
+    },
+    {
+      "id": 6002,
+      "sport": "rugby",
+      "league": "United Rugby Championship",
+      "country": "Europe",
+      "homeTeam": "Leinster",
+      "awayTeam": "Munster",
+      "date": "2025-11-01",
+      "time": "17:00",
+      "venue": "Stadium",
+      "prediction": "Vitória Casa",
+      "predictionCode": "Moneyline Casa",
+      "odds": {
+        "home": 3.6,
+        "away": 3.26,
+        "draw": 3.55
+      },
+      "mainOdd": 1.85,
+      "probability": 60,
+      "confidence": "low",
+      "analysis": [
+        "Leinster apresenta forte desempenho recente",
+        "Munster com momento inconstante fora de casa",
+        "Estatísticas e forma recente favorecem este prognóstico",
+        "Análise de IA indica 60% de probabilidade"
+      ],
+      "stats": {
+        "homeForm": "V-V-E-V-D",
+        "awayForm": "E-D-V-E-D",
+        "h2h": "Equilíbrio nos últimos confrontos",
+        "goals": "Média de 2.7 pontos/gols"
+      },
+      "highlight": false
+    },
+    {
+      "id": 6003,
+      "sport": "rugby",
+      "league": "Super Rugby",
+      "country": "International",
+      "homeTeam": "Crusaders",
+      "awayTeam": "Blues",
+      "date": "2025-10-30",
+      "time": "15:00",
+      "venue": "Stadium",
+      "prediction": "Handicap -7.5 Casa",
+      "predictionCode": "Spread -7.5",
+      "odds": {
+        "home": 2.49,
+        "away": 4.52,
+        "draw": 4.09
+      },
+      "mainOdd": 1.9,
+      "probability": 60,
+      "confidence": "low",
+      "analysis": [
+        "Crusaders apresenta forte desempenho recente",
+        "Blues com momento inconstante fora de casa",
+        "Estatísticas e forma recente favorecem este prognóstico",
+        "Análise de IA indica 60% de probabilidade"
+      ],
+      "stats": {
+        "homeForm": "V-V-E-V-D",
+        "awayForm": "E-D-V-E-D",
+        "h2h": "Equilíbrio nos últimos confrontos",
+        "goals": "Média de 2.6 pontos/gols"
+      },
+      "highlight": false
+    },
+    {
+      "id": 6004,
+      "sport": "rugby",
+      "league": "Six Nations",
+      "country": "Europe",
+      "homeTeam": "England",
+      "awayTeam": "Ireland",
+      "date": "2025-10-31",
+      "time": "16:00",
+      "venue": "Stadium",
+      "prediction": "Handicap -7.5 Casa",
+      "predictionCode": "Spread -7.5",
+      "odds": {
+        "home": 2.18,
+        "away": 2.86,
+        "draw": 3.56
+      },
+      "mainOdd": 1.9,
+      "probability": 60,
+      "confidence": "low",
+      "analysis": [
+        "England apresenta forte desempenho recente",
+        "Ireland com momento inconstante fora de casa",
+        "Estatísticas e forma recente favorecem este prognóstico",
+        "Análise de IA indica 60% de probabilidade"
+      ],
+      "stats": {
+        "homeForm": "V-V-E-V-D",
+        "awayForm": "E-D-V-E-D",
+        "h2h": "Equilíbrio nos últimos confrontos",
+        "goals": "Média de 2.4 pontos/gols"
+      },
+      "highlight": false
+    },
+    {
+      "id": 6005,
+      "sport": "rugby",
+      "league": "The Rugby Championship",
+      "country": "International",
+      "homeTeam": "New Zealand",
+      "awayTeam": "South Africa",
+      "date": "2025-11-01",
+      "time": "17:00",
+      "venue": "Stadium",
+      "prediction": "Handicap -7.5 Casa",
+      "predictionCode": "Spread -7.5",
+      "odds": {
+        "home": 2.25,
+        "away": 2.86,
+        "draw": 3.55
+      },
+      "mainOdd": 1.9,
+      "probability": 60,
+      "confidence": "low",
+      "analysis": [
+        "New Zealand apresenta forte desempenho recente",
+        "South Africa com momento inconstante fora de casa",
+        "Estatísticas e forma recente favorecem este prognóstico",
+        "Análise de IA indica 60% de probabilidade"
+      ],
+      "stats": {
+        "homeForm": "V-V-E-V-D",
+        "awayForm": "E-D-V-E-D",
+        "h2h": "Equilíbrio nos últimos confrontos",
+        "goals": "Média de 2.9 pontos/gols"
+      },
+      "highlight": false
+    },
+    {
+      "id": 4000,
+      "sport": "table_tennis",
+      "league": "China Super League",
+      "country": "China",
+      "homeTeam": "Ma Long",
+      "awayTeam": "Fan Zhendong",
+      "date": "2025-10-30",
+      "time": "15:00",
+      "venue": "Sports Hall",
+      "prediction": "Vitória Casa",
+      "predictionCode": "Moneyline",
+      "odds": {
+        "home": 2.93,
+        "away": 3.94
+      },
+      "mainOdd": 1.7,
+      "probability": 60,
+      "confidence": "low",
+      "analysis": [
+        "Ma Long apresenta forte desempenho recente",
+        "Fan Zhendong com momento inconstante fora de casa",
+        "Estatísticas e forma recente favorecem este prognóstico",
+        "Análise de IA indica 60% de probabilidade"
+      ],
+      "stats": {
+        "homeForm": "V-V-E-V-D",
+        "awayForm": "E-D-V-E-D",
+        "h2h": "Equilíbrio nos últimos confrontos",
+        "goals": "Média de 3.1 pontos/gols"
+      },
+      "highlight": false
+    },
+    {
+      "id": 4001,
+      "sport": "table_tennis",
+      "league": "Bundesliga",
+      "country": "Germany",
+      "homeTeam": "Timo Boll",
+      "awayTeam": "Dimitrij Ovtcharov",
+      "date": "2025-10-31",
+      "time": "16:00",
+      "venue": "Sports Hall",
+      "prediction": "Mais de 4.5 Games",
+      "predictionCode": "Over 4.5",
+      "odds": {
+        "home": 2.04,
+        "away": 4.28
+      },
+      "mainOdd": 1.75,
+      "probability": 60,
+      "confidence": "low",
+      "analysis": [
+        "Timo Boll apresenta forte desempenho recente",
+        "Dimitrij Ovtcharov com momento inconstante fora de casa",
+        "Estatísticas e forma recente favorecem este prognóstico",
+        "Análise de IA indica 60% de probabilidade"
+      ],
+      "stats": {
+        "homeForm": "V-V-E-V-D",
+        "awayForm": "E-D-V-E-D",
+        "h2h": "Equilíbrio nos últimos confrontos",
+        "goals": "Média de 3.0 pontos/gols"
+      },
+      "highlight": false
+    },
+    {
+      "id": 4002,
+      "sport": "table_tennis",
+      "league": "T.League",
+      "country": "Japan",
+      "homeTeam": "Tomokazu Harimoto",
+      "awayTeam": "Jun Mizutani",
+      "date": "2025-11-01",
+      "time": "17:00",
+      "venue": "Sports Hall",
+      "prediction": "Mais de 4.5 Games",
+      "predictionCode": "Over 4.5",
+      "odds": {
+        "home": 2.58,
+        "away": 4.26
+      },
+      "mainOdd": 1.75,
+      "probability": 60,
+      "confidence": "low",
+      "analysis": [
+        "Tomokazu Harimoto apresenta forte desempenho recente",
+        "Jun Mizutani com momento inconstante fora de casa",
+        "Estatísticas e forma recente favorecem este prognóstico",
+        "Análise de IA indica 60% de probabilidade"
+      ],
+      "stats": {
+        "homeForm": "V-V-E-V-D",
+        "awayForm": "E-D-V-E-D",
+        "h2h": "Equilíbrio nos últimos confrontos",
+        "goals": "Média de 2.6 pontos/gols"
+      },
+      "highlight": false
+    },
+    {
+      "id": 5000,
+      "sport": "tennis",
+      "league": "ATP Tour",
+      "country": "World",
+      "homeTeam": "Novak Djokovic",
+      "awayTeam": "Carlos Alcaraz",
+      "date": "2025-10-30",
+      "time": "14:00",
+      "venue": "Court",
+      "prediction": "Vitória Casa",
+      "predictionCode": "Moneyline",
+      "odds": {
+        "home": 1.97,
+        "away": 4.35
+      },
+      "mainOdd": 1.85,
+      "probability": 60,
+      "confidence": "low",
+      "analysis": [
+        "Novak Djokovic apresenta forte desempenho recente",
+        "Carlos Alcaraz com momento inconstante fora de casa",
+        "Estatísticas e forma recente favorecem este prognóstico",
+        "Análise de IA indica 60% de probabilidade"
+      ],
+      "stats": {
+        "homeForm": "V-V-E-V-D",
+        "awayForm": "E-D-V-E-D",
+        "h2h": "Equilíbrio nos últimos confrontos",
+        "goals": "Média de 2.7 pontos/gols"
+      },
+      "highlight": false
+    },
+    {
+      "id": 5001,
+      "sport": "tennis",
+      "league": "ATP Masters 1000",
+      "country": "World",
+      "homeTeam": "Rafael Nadal",
+      "awayTeam": "Jannik Sinner",
+      "date": "2025-10-31",
+      "time": "15:00",
+      "venue": "Court",
+      "prediction": "Vitória Casa",
+      "predictionCode": "Moneyline",
+      "odds": {
+        "home": 2.98,
+        "away": 3.24
+      },
+      "mainOdd": 1.85,
+      "probability": 60,
+      "confidence": "low",
+      "analysis": [
+        "Rafael Nadal apresenta forte desempenho recente",
+        "Jannik Sinner com momento inconstante fora de casa",
+        "Estatísticas e forma recente favorecem este prognóstico",
+        "Análise de IA indica 60% de probabilidade"
+      ],
+      "stats": {
+        "homeForm": "V-V-E-V-D",
+        "awayForm": "E-D-V-E-D",
+        "h2h": "Equilíbrio nos últimos confrontos",
+        "goals": "Média de 2.3 pontos/gols"
+      },
+      "highlight": false
+    },
+    {
+      "id": 5002,
+      "sport": "tennis",
+      "league": "WTA Tour",
+      "country": "World",
+      "homeTeam": "Iga Swiatek",
+      "awayTeam": "Aryna Sabalenka",
+      "date": "2025-11-01",
+      "time": "16:00",
+      "venue": "Court",
+      "prediction": "Vitória Casa em Sets",
+      "predictionCode": "2-0 Sets",
+      "odds": {
+        "home": 1.92,
+        "away": 3.04
+      },
+      "mainOdd": 2.0,
+      "probability": 60,
+      "confidence": "low",
+      "analysis": [
+        "Iga Swiatek apresenta forte desempenho recente",
+        "Aryna Sabalenka com momento inconstante fora de casa",
+        "Estatísticas e forma recente favorecem este prognóstico",
+        "Análise de IA indica 60% de probabilidade"
+      ],
+      "stats": {
+        "homeForm": "V-V-E-V-D",
+        "awayForm": "E-D-V-E-D",
+        "h2h": "Equilíbrio nos últimos confrontos",
+        "goals": "Média de 3.0 pontos/gols"
+      },
+      "highlight": false
+    },
+    {
+      "id": 5003,
+      "sport": "tennis",
+      "league": "ATP 500",
+      "country": "World",
+      "homeTeam": "Daniil Medvedev",
+      "awayTeam": "Stefanos Tsitsipas",
+      "date": "2025-10-30",
+      "time": "17:00",
+      "venue": "Court",
+      "prediction": "Mais de 22.5 Games",
+      "predictionCode": "Over 22.5",
+      "odds": {
+        "home": 3.05,
+        "away": 4.56
+      },
+      "mainOdd": 1.8,
+      "probability": 60,
+      "confidence": "low",
+      "analysis": [
+        "Daniil Medvedev apresenta forte desempenho recente",
+        "Stefanos Tsitsipas com momento inconstante fora de casa",
+        "Estatísticas e forma recente favorecem este prognóstico",
+        "Análise de IA indica 60% de probabilidade"
+      ],
+      "stats": {
+        "homeForm": "V-V-E-V-D",
+        "awayForm": "E-D-V-E-D",
+        "h2h": "Equilíbrio nos últimos confrontos",
+        "goals": "Média de 2.9 pontos/gols"
+      },
+      "highlight": false
+    }
+  ]
+}
